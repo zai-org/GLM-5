@@ -77,21 +77,23 @@ npx clawhub@latest install glmv-caption
 npx clawhub@latest install glm-image-generation
 ```
 
-Clawhub accepts one skill per `install` command. To install multiple skills,
-run one command per skill. This shell loop stops on the first failed install
-(for example, if the registry is rate-limited):
+Clawhub accepts one skill per `install` command. This Bash loop runs one command
+per skill. If an install fails, the subshell returns its exit status without
+closing your terminal.
 
 ```bash
-for skill in \
-  glmocr glmocr-table glmocr-formula glmocr-handwriting \
-  glm-image-generation glmv-caption glmv-prompt-gen glmv-resume-screen \
-  glmv-grounding glmv-doc-based-writing glmv-pdf-to-ppt glmv-pdf-to-web \
-  glmv-prd-to-app glmv-web-replication; do
-  npx clawhub@latest install "$skill" || break
-done
+(
+  for skill in \
+    glmocr glmocr-table glmocr-formula glmocr-handwriting \
+    glm-image-generation glmv-caption glmv-prompt-gen glmv-resume-screen \
+    glmv-grounding glmv-doc-based-writing glmv-pdf-to-ppt glmv-pdf-to-web \
+    glmv-prd-to-app glmv-web-replication; do
+    npx clawhub@latest install "$skill" || exit "$?"
+  done
+)
 ```
 
-Clawhub 的每条 `install` 命令只接受一个技能；以上循环逐个安装，并在首次失败时停止。
+Clawhub 每次只能安装一个技能。以上循环在 Bash 子 Shell 中逐个安装，首次失败时返回该命令的退出状态，并保留当前终端。
 
 ### Method B: If Clawhub is rate-limited
 
@@ -110,15 +112,18 @@ Use one of the following:
 
 ### Method C: Install from GitHub source
 
-Use each skill's official path (see catalog above).
-
-General idea:
+Use the repository and path in the catalog above. For example, to check out
+only the `glmocr` skill and its supporting files, run these commands in a new directory.
 
 ```bash
-git clone https://github.com/zai-org/<REPO>.git
+git clone --depth 1 --filter=blob:none --sparse https://github.com/zai-org/GLM-OCR.git
+git -C GLM-OCR sparse-checkout set skills/glmocr
 ```
 
-Then follow that skill's own `SKILL.md` for exact setup steps.
+Follow `GLM-OCR/skills/glmocr/SKILL.md` for setup. Keep the entire `glmocr/` directory
+together so that the skill can find its `scripts/` and `references/`.
+
+例如，以上命令会从官方仓库检出 `glmocr` 技能。请按 `GLM-OCR/skills/glmocr/SKILL.md` 完成配置，保留同目录下的脚本和参考文件。其他技能的仓库和路径见上方目录。
 
 ---
 
