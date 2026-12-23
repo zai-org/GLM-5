@@ -111,6 +111,7 @@ GLM-5 专为复杂系统工程和长周期智能体任务而设计。在我们�
 - **GLM-5.2** 的 `reasoning_effort` 仅接受 `high` 和 `max` 两档，默认值为 `max`，回退行为相同。
 - **GLM-5.3 与 GLM-5.3-Flash** 支持通过 `reasoning_effort` 参数控制思考力度，可选 `low`、`high`、`max` 三档。若不传入（或设置为其他任意值），默认为 `max`；如需使用 `low` 或 `high` 档，请显式传入。对于基准测试和榜单复现场景，请保持默认的 `max`。
 - 在 GLM-5.3 和 GLM-5.3-Flash 的 chat template 中，`clear_thinking` 若不传入则默认为 `false`。对于对话场景，请显式传入 `clear_thinking=true`。
+- 在 GLM-5.3-Flash 的多轮 Agent 场景中，若有意使用保留思考的模式（`clear_thinking=false`），后续请求的对应 assistant 消息应包含推理 API 返回的思考内容。Chat template 从 `reasoning_content` 读取历史思考内容；如果客户端省略该字段，仅传递可见回答和工具调用，模板将渲染空的思考块。请使用推理 API 支持的思考字段（也可能命名为 `reasoning`），并保留原始工具调用及其对应的工具返回结果。保留思考内容会增加上下文长度，计算上下文预算时应将其纳入。
 
 ## 微调 GLM-5 系列模型
 
