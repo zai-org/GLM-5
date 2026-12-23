@@ -84,6 +84,8 @@ On [Vending Bench 2](https://andonlabs.com/evals/vending-bench-2), a benchmark t
 
 | Model              | Download Links                                                                                                                                    | Model Size | Precision |
 |--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|------------|-----------|
+| GLM-5.4            | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.4)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.4)                   | 744B-A40B  | FP8  |
+| GLM-5.4-BF16       | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.4-BF16)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.4-BF16)         | 744B-A40B  | BF16 |
 | GLM-5.3            | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.3)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.3)                       | 744B-A40B  | FP8       |
 | GLM-5.3-BF16       | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.3-BF16)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.3-BF16)             | 744B-A40B  | BF16      |
 | GLM-5.3-Flash      | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.3-Flash)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash)           | 320B-A18B  | FP8       |
@@ -96,6 +98,13 @@ On [Vending Bench 2](https://andonlabs.com/evals/vending-bench-2), a benchmark t
 | GLM-5-FP8          | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5-FP8)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5-FP8)                   | 744B-A40B  | FP8       |
 
 ## Serve GLM-5 Series Models Locally
+
+### GLM-5.4 
+
+- [SGLang](https://github.com/sgl-project/sglang) — see [cookbook](https://cookbook.sglang.io/autoregressive/GLM/GLM-5.4)
+- [vLLM](https://github.com/vllm-project/vllm) — see [recipes](https://recipes.vllm.ai/zai-org/GLM-5.4)
+- [TokenSpeed](https://github.com/lightseekorg/tokenspeed) — see [here](https://lightseek.org/tokenspeed/recipes/models#glm-5-4)
+- [Transformers](https://github.com/huggingface/transformers) — see [transformers docs](https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/glm_loop.md)
 
 ### GLM-5.3-Flash
 
