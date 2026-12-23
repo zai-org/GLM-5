@@ -1,4 +1,4 @@
-# GLM-5.3 & GLM-5.2 & GLM-5.1 & GLM-5
+# GLM-5 系列开源模型
 
 <div align="center">
 <img src=resources/logo.svg width="15%"/>
@@ -6,14 +6,24 @@
 <p align="center">
     👋 加入我们的 <a href="resources/WECHAT.md" target="_blank">微信</a> 或 <a href="https://discord.gg/Hc5z9bx5Xw" target="_blank">Discord</a> 社区。
     <br>
-    📖 查看 GLM-5.3-Flash <a href="https://z.ai/blog/glm-5.3-flash" target="_blank">技术博客</a>、GLM-5.3 <a href="https://z.ai/blog/glm-5.3" target="_blank">技术博客</a> 和 GLM-5 <a href="https://arxiv.org/abs/2602.15763" target="_blank">技术报告</a>。
+    📖 查看 GLM-5.4 <a href="https://z.ai/blog/glm-5.4" target="_blank">技术博客</a> 和 GLM-5 <a href="https://arxiv.org/abs/2602.15763" target="_blank">技术报告</a>。
     <br>
-    📍 在 <a href="https://docs.bigmodel.cn/cn/guide/models/text/glm-5.3">API 平台</a> 使用 GLM-5.3 & GLM-5.3-Flash API 服务。
+    📍 在 <a href="https://docs.bigmodel.cn/cn/guide/models/text/glm-5.3">API 平台</a> 使用 GLM-5.4 API 服务。
     <br>
-    🔜 在 <a href="https://z.ai">z.ai</a> 上体验 GLM-5.3 & GLM-5.3-Flash。
+    🔜 在 <a href="https://z.ai">z.ai</a> 上体验 GLM-5.4。
 </p>
 
 ## 简介
+
+### GLM-5.4
+
+GLM-5.4 是我们首款基于 Loop Transformer 架构打造的旗舰模型，其智能水平可媲美参数规模达 2 万亿至 3 万亿的模型。
+
+GLM-5.4 标志着 **Generalized Coding** 时代的开启。代码将成为解决更广泛任务、解锁全新能力的基础。
+
+>The Loop Architecture
+> 
+> ![model_54](resources/model_54.png)
 
 ### GLM-5.3 & GLM-5.3-Flash
 
