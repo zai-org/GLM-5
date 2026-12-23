@@ -99,6 +99,13 @@ GLM-5 专为复杂系统工程和长周期智能体任务而设计。在我们�
 
 ## 本地部署 GLM-5 系列模型
 
+### GLM-5.4 
+
+- [SGLang](https://github.com/sgl-project/sglang) — 参见 [cookbook](https://cookbook.sglang.io/autoregressive/GLM/GLM-5.4)
+- [vLLM](https://github.com/vllm-project/vllm) — 参见 [recipes](https://recipes.vllm.ai/zai-org/GLM-5.4)
+- [TokenSpeed](https://github.com/light参见korg/tokenspeed) — 参见 [here](https://lightseek.org/tokenspeed/recipes/models#glm-5-4)
+- [Transformers](https://github.com/huggingface/transformers) — 参见 [transformers docs](https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/glm_loop.md)
+- 
 ### GLM-5.3-Flash
 
 - [SGLang](https://github.com/sgl-project/sglang) — 参见 [cookbook](https://cookbook.sglang.io/autoregressive/GLM/GLM-5.3-Flash)
