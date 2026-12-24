@@ -131,6 +131,7 @@ On [Vending Bench 2](https://andonlabs.com/evals/vending-bench-2), a benchmark t
 - **GLM-5.2** accept only `high` and `max` for `reasoning_effort`, with the same `max` default and the same fallback behavior.
 - **GLM-5.3 and GLM-5.3-Flash** supports controlling the thinking budget through the `reasoning_effort` parameter, which accepts three levels: `low`, `high`, and `max`. It defaults to `max` if not passed (or if set to any other value). To use `low` or `high`, pass them explicitly. For benchmark and leaderboard reproduction, keep the default `max`.
 - In the chat template for GLM-5.3 and GLM-5.3-Flash, `clear_thinking` defaults to `false` if not passed. For chat scenarios, explicitly pass `clear_thinking=true`.
+- For multi-turn agent workflows that intentionally use preserved thinking with GLM-5.3-Flash (`clear_thinking=false`), include the reasoning returned by the serving API in the corresponding assistant messages on subsequent requests. The chat template reads this history from `reasoning_content`; if the client omits it (and sends only the visible answer and tool calls), the template renders empty thinking blocks. Use the reasoning field supported by your serving API, which may name it `reasoning` instead, and retain the original tool calls and matching tool results. Preserving reasoning adds to the context length, so account for it in the context budget.
 
 ## Fine-tuning GLM-5 Series Models
 
