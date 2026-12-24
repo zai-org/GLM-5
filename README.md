@@ -84,7 +84,8 @@ On [Vending Bench 2](https://andonlabs.com/evals/vending-bench-2), a benchmark t
 
 | Model              | Download Links                                                                                                                                    | Model Size | Precision |
 |--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|------------|-----------|
-| GLM-5.4            | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.4)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.4)                   | 744B-A40B  | FP8  |
+| GLM-5.4     | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.4)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.4)                   | 744B-A40B  | MXFP8  |
+| GLM-5.4-FP8  | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.4-FP8)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.4-FP8)         | 744B-A40B  | FP8 |
 | GLM-5.4-BF16       | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.4-BF16)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.4-BF16)         | 744B-A40B  | BF16 |
 | GLM-5.3            | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.3)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.3)                       | 744B-A40B  | FP8       |
 | GLM-5.3-BF16       | [🤗 Hugging Face](https://huggingface.co/zai-org/GLM-5.3-BF16)<br> [🤖 ModelScope](https://modelscope.cn/models/ZhipuAI/GLM-5.3-BF16)             | 744B-A40B  | BF16      |
